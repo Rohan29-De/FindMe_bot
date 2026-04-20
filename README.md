@@ -135,19 +135,11 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 This project fulfills all requirements for the Automated Micro-Influencer Outreach System assignment:
 
-- ✅ Influencer Discovery (50 Indian micro-influencers)
-- ✅ Filtering/Classification (niche, platform, engagement, geography)
-- ✅ Profile Enrichment (email, metrics, content themes, links)
-- ✅ Message Personalization (email 60-90 words, DM 15-30 words)
-- ✅ API Integration for outreach
-
-## Screenshots
-
-The dashboard features:
-- Dark-themed UI with orange/cyan accents
-- 4-stage pipeline visualization
-- Responsive grid layout for influencer cards
-- Interactive modal for outreach generation
+-  Influencer Discovery (50 Indian micro-influencers)
+-  Filtering/Classification (niche, platform, engagement, geography)
+-  Profile Enrichment (email, metrics, content themes, links)
+-  Message Personalization (email 60-90 words, DM 15-30 words)
+-  API Integration for outreach
 
 ## License
 
